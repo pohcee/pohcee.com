@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="canonical" href="https://pohcee.github.io/dcmnorm/viewer/">
+<noscript><meta http-equiv="refresh" content="0; url=https://pohcee.github.io/dcmnorm/viewer/?moved=1"></noscript>
+<title>dcmnorm has moved</title>
+<script>
+// The dcmnorm demos are at pohcee.github.io/dcmnorm/ now, each page at the same path. `moved` makes it an address that no browser
+// has in its cache: that one used to lead here, permanently.
+(function () {
+  if (!/^\/dcmnorm(\/|$)/.test(location.pathname)) return;
+  var to = new URL("https://pohcee.github.io" + location.pathname + location.search + location.hash);
+  if (/^\/dcmnorm$/.test(to.pathname)) to.pathname = "/dcmnorm/";
+  to.searchParams.set("moved", "1");
+  location.replace(to.href);
+})();
+</script>
+</head>
+<body>
+<p>This page has moved to <a href="https://pohcee.github.io/dcmnorm/viewer/?moved=1">pohcee.github.io/dcmnorm/viewer</a>.</p>
+</body>
+</html>
